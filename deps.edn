@@ -7,7 +7,7 @@
  ;; hive-help turns a refusal into a message a human or an agent can act on
  ;; (the fleet's shared error vocabulary). Boundary only: the portable
  ;; namespaces answer error VALUES, and hive-kdenlive.addon renders them.
- :deps {org.clojure/clojure {:mvn/version "1.12.6"}
+ :deps {org.clojure/clojure {:mvn/version "1.12.8"}
         io.github.hive-agi/hive-addon {:mvn/version "1.1.16"}
         io.github.hive-agi/hive-help {:mvn/version "0.2.3"}}
 
