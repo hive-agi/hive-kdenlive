@@ -1,5 +1,14 @@
 # hive-kdenlive
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-kdenlive.svg)](https://clojars.org/io.github.hive-agi/hive-kdenlive)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-kdenlive)](https://cljdoc.org/d/io.github.hive-agi/hive-kdenlive/CURRENT)
+[![release](https://github.com/hive-agi/hive-kdenlive/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-kdenlive/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 Kdenlive / MLT video editing as MCP tools: an `IAddon` (`hive.kdenlive`) that
 edits and renders timelines with **no Kdenlive running**, reaches a patched
 Kdenlive over HTTP when one is, and drives libmlt natively from clojurust.
